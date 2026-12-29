@@ -1,0 +1,1 @@
+Generated outputs from `python annotate_hits.py` are written here. Commit the generated results if you want reviewers to see the exact analysis output.

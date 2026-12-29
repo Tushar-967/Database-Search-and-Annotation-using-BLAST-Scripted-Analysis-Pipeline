@@ -1,0 +1,10 @@
+{
+  "hit_table": "data/raw/K6YPGPAB016-Alignment-HitTable.csv",
+  "descriptions": "data/raw/K6YPGPAB016-Alignment-Descriptions.csv",
+  "output": "results/annotation_table.csv",
+  "summary": "results/summary.json",
+  "query_length": 1000,
+  "top_n": 10,
+  "min_identity": 0.0,
+  "max_evalue": null
+}

@@ -1,0 +1,1 @@
+Place the original NCBI BLAST CSV exports in this directory. Do not rename them unless you also update `config.json`.
